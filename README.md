@@ -1,2 +1,12 @@
 # PSCS_387-GOBARdhan---Low-cost-kits-to-measure-nutrient-content-of-F-L-OM-Hardware-Clean-Green
  At the village level, the production and utilization of  Fermented/Liquid Organic Manure (F/L OM) face significant challenges, particularly  in understanding the nutrient profile of the bio-slurry. This lack of awareness often  leads to inefficient application, reduced crop yield, and potential environmental issues due to over or under-application
+ Accurately measuring the nutrient content 
+of F/L OM is essential for optimizing its use and ensuring sustainable agricultural 
+practices. However, existing solutions are often expensive and complex, making 
+them inaccessible to small farmers. Expected Solution: The development of low_x0002_cost, 
+easy-to-use kits that can accurately measure the nutrient content of F/L OM. 
+These kits should be affordable for small farmers and provide reliable data on the 
+levels of nitrogen, phosphorus, potassium, and other essential nutrients. This will 
+enable farmers to make informed decisions about the application of F/L OM, 
+thereby improving soil health, crop yield, and overall sustainability.
+
